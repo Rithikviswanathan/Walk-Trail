@@ -1,0 +1,1 @@
+WalkTrail is a social fitness web application designed to bridge the gap between solo exercise and community motivation. Built for adults looking for accountability and companionship, WalkTrail allows users to find local walking buddies, join fitness challenges, and track their progress in a vibrant, social environment.
